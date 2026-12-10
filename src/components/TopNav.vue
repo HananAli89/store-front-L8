@@ -2,7 +2,8 @@
   <nav>
     <div class="logo">
       <a href="/">
-        <img src="/algonquin-pet-store.png" alt="Algonquin Pet Store Logo">
+        <img src="/store-logo.svg" alt="Best Buy Cloud Store logo">
+        <span>Best Buy Cloud Store</span>
       </a>
     </div>
     <button class="hamburger" @click="toggleNav">
@@ -40,7 +41,7 @@ nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color: #3c673cd7;
+  background-color: #0046BE;
   color: #fff;
   padding-top: 0.5rem;
   padding-left: 1rem;
@@ -50,6 +51,14 @@ nav {
   top: 0;
   left: 0;
   right: 0;
+}
+
+.logo a {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.4rem;
+  font-weight: bold;
 }
 
 nav img {
@@ -110,7 +119,7 @@ nav img {
     top: 100%;
     left: 0;
     right: 0;
-    background-color: #333;
+    background-color: #0046be;
     padding: 1rem;
   }
 
