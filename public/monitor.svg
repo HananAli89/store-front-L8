@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F9FC"/><stop offset="1" stop-color="#DDE5F1"/></linearGradient>
+<radialGradient id="sh" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#1B2A44" stop-opacity="0.28"/><stop offset="1" stop-color="#1B2A44" stop-opacity="0"/></radialGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E4E9F0"/><stop offset="1" stop-color="#A9B4C4"/></linearGradient>
+<linearGradient id="dark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A4252"/><stop offset="1" stop-color="#151A23"/></linearGradient>
+<linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2B6BFF"/><stop offset="0.55" stop-color="#7B4DFF"/><stop offset="1" stop-color="#FF5FA2"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF9A5C"/><stop offset="0.6" stop-color="#FFC977"/><stop offset="1" stop-color="#FFE3A8"/></linearGradient>
+<linearGradient id="gloss" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.35"/><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+
+</defs>
+<rect width="600" height="600" rx="28" fill="url(#bg)"/>
+<rect x="28" y="28" rx="16" width="153" height="34" fill="#0046BE"/>
+<text x="46" y="51" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="1.5" fill="#FFE000">COMPUTERS</text>
+<ellipse cx="300" cy="480" rx="170" ry="20" fill="url(#sh)"/>
+<rect x="80" y="120" width="440" height="265" rx="10" fill="url(#dark)"/>
+<rect x="90" y="130" width="420" height="236" rx="3" fill="url(#wall)"/>
+<path d="M90 130h420L90 320z" fill="url(#gloss)"/>
+<circle cx="300" cy="376" r="3" fill="#6B7487"/>
+<path d="M280 385h40l10 70h-60z" fill="url(#metal)"/>
+<rect x="210" y="452" width="180" height="16" rx="8" fill="url(#metal)"/>
+</svg>

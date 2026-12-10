@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F9FC"/><stop offset="1" stop-color="#DDE5F1"/></linearGradient>
+<radialGradient id="sh" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#1B2A44" stop-opacity="0.28"/><stop offset="1" stop-color="#1B2A44" stop-opacity="0"/></radialGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E4E9F0"/><stop offset="1" stop-color="#A9B4C4"/></linearGradient>
+<linearGradient id="dark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A4252"/><stop offset="1" stop-color="#151A23"/></linearGradient>
+<linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2B6BFF"/><stop offset="0.55" stop-color="#7B4DFF"/><stop offset="1" stop-color="#FF5FA2"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF9A5C"/><stop offset="0.6" stop-color="#FFC977"/><stop offset="1" stop-color="#FFE3A8"/></linearGradient>
+<linearGradient id="gloss" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.35"/><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+<linearGradient id="wave" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00D4FF"/><stop offset="0.5" stop-color="#8A3BFF"/><stop offset="1" stop-color="#FF3D7F"/></linearGradient>
+</defs>
+<rect width="600" height="600" rx="28" fill="url(#bg)"/>
+<rect x="28" y="28" rx="16" width="75" height="34" fill="#0046BE"/>
+<text x="46" y="51" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="1.5" fill="#FFE000">TVS</text>
+<ellipse cx="300" cy="460" rx="200" ry="20" fill="url(#sh)"/>
+<rect x="40" y="140" width="520" height="300" rx="6" fill="#0B0D12"/>
+<rect x="46" y="146" width="508" height="288" rx="2" fill="#000"/>
+<path d="M46 330c80-90 160 40 250-30s170-80 258-10v40c-90-60-170-10-258 40s-170-60-250 20z" fill="url(#wave)"/>
+<path d="M46 370c90-70 170 20 250-20s180-60 258 0v20c-90-40-170 0-258 35s-160-40-250 10z" fill="url(#wave)" opacity="0.5"/>
+<path d="M46 146h508L46 330z" fill="url(#gloss)" opacity="0.35"/>
+<rect x="250" y="440" width="100" height="12" rx="3" fill="#2A2F3A"/>
+<rect x="200" y="450" width="200" height="12" rx="6" fill="#3A404C"/>
+</svg>

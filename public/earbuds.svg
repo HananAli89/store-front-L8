@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F9FC"/><stop offset="1" stop-color="#DDE5F1"/></linearGradient>
+<radialGradient id="sh" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#1B2A44" stop-opacity="0.28"/><stop offset="1" stop-color="#1B2A44" stop-opacity="0"/></radialGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E4E9F0"/><stop offset="1" stop-color="#A9B4C4"/></linearGradient>
+<linearGradient id="dark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A4252"/><stop offset="1" stop-color="#151A23"/></linearGradient>
+<linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2B6BFF"/><stop offset="0.55" stop-color="#7B4DFF"/><stop offset="1" stop-color="#FF5FA2"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF9A5C"/><stop offset="0.6" stop-color="#FFC977"/><stop offset="1" stop-color="#FFE3A8"/></linearGradient>
+<linearGradient id="gloss" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.35"/><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+
+</defs>
+<rect width="600" height="600" rx="28" fill="url(#bg)"/>
+<rect x="28" y="28" rx="16" width="101" height="34" fill="#0046BE"/>
+<text x="46" y="51" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="1.5" fill="#FFE000">AUDIO</text>
+<ellipse cx="300" cy="470" rx="190" ry="22" fill="url(#sh)"/>
+<rect x="170" y="290" width="260" height="170" rx="70" fill="#FFFFFF" stroke="#D3DAE5" stroke-width="4"/>
+<path d="M174 330h252" stroke="#D3DAE5" stroke-width="4"/>
+<path d="M190 300a110 60 0 0 1 220 0z" fill="#F1F4F8"/>
+<rect x="288" y="395" width="24" height="8" rx="4" fill="#3BD16F"/>
+<g transform="rotate(-18 230 220)"><circle cx="230" cy="215" r="44" fill="#FFFFFF" stroke="#D3DAE5" stroke-width="4"/><circle cx="230" cy="215" r="20" fill="#2A3140"/><rect x="215" y="245" width="30" height="80" rx="15" fill="#FFFFFF" stroke="#D3DAE5" stroke-width="4"/></g>
+<g transform="rotate(18 370 220)"><circle cx="370" cy="215" r="44" fill="#FFFFFF" stroke="#D3DAE5" stroke-width="4"/><circle cx="370" cy="215" r="20" fill="#2A3140"/><rect x="355" y="245" width="30" height="80" rx="15" fill="#FFFFFF" stroke="#D3DAE5" stroke-width="4"/></g>
+</svg>
