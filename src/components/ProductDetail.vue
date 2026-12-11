@@ -10,7 +10,7 @@
       <p>{{ product.description }}</p>
       <div class="product-controls">
         <p>
-          <b>Price: <span class="price">{{ product.price }}</span></b>
+          <b>Price: <span class="price">${{ product.price.toFixed(2) }}</span></b>
         </p>
         <input type="number" v-model="quantity" min="1" class="quantity-input" />
         <button @click="addToCart">Add to Cart</button>
