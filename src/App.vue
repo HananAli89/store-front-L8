@@ -277,10 +277,12 @@ button {
 .product-controls button {
   flex: 1;
   font-weight: 600;
+  background-color: #FFE000;
+  color: #1D252C;
 }
 
 .product-controls button:hover {
-  background-color: #004a6c;
+  background-color: #F5D400;
 }
 
 .product-price {
